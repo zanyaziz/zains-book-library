@@ -669,12 +669,22 @@
       "date": "2026-11-28",
       "audio": "assets/audio/inside-the-box.mp3",
       "summary_pdf": "assets/summaries/inside-the-box.pdf"
+    },
+    {
+      "episode": 68,
+      "slug": "princes-and-thieves",
+      "title": "Princes and Thieves",
+      "author": "Matthew Cole",
+      "blurb": "In late 2017, Dutch military intelligence learned that Russian hackers had compromised Jared Kushner's iPhone, and then watched his phone screen for roughly eighteen months.",
+      "date": "2026-11-28",
+      "audio": "assets/audio/princes-and-thieves.mp3",
+      "summary_pdf": "assets/summaries/princes-and-thieves.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
   "upcoming": [
     {
-      "episode": 68,
+      "episode": 69,
       "title": "The Disappearance of Insight",
       "author": "Frank C. Keil"
     }
