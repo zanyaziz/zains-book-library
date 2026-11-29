@@ -679,6 +679,16 @@
       "date": "2026-11-28",
       "audio": "assets/audio/princes-and-thieves.mp3",
       "summary_pdf": "assets/summaries/princes-and-thieves.pdf"
+    },
+    {
+      "episode": 69,
+      "slug": "disappearance-of-insight",
+      "title": "The Disappearance of Insight",
+      "author": "Frank C. Keil",
+      "blurb": "Children are born scientists. From infancy they stare longer at things that violate their expectations, and as toddlers they ask \"why\" until adults run out of answers.",
+      "date": "2026-11-29",
+      "audio": "assets/audio/disappearance-of-insight.mp3",
+      "summary_pdf": "assets/summaries/disappearance-of-insight.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
