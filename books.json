@@ -682,11 +682,5 @@
     }
   ],
   "series": "Zains Morning Commute Books",
-  "upcoming": [
-    {
-      "episode": 69,
-      "title": "The Disappearance of Insight",
-      "author": "Frank C. Keil"
-    }
-  ]
+  "upcoming": []
 }
