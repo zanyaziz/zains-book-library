@@ -689,6 +689,16 @@
       "date": "2026-11-29",
       "audio": "assets/audio/disappearance-of-insight.mp3",
       "summary_pdf": "assets/summaries/disappearance-of-insight.pdf"
+    },
+    {
+      "episode": 70,
+      "slug": "blink",
+      "title": "Blink",
+      "author": "Malcolm Gladwell",
+      "blurb": "Malcolm Gladwell's *Blink* is about the two seconds that change everything: the instant you meet someone, taste something, or walk into a room, and your brain makes a judgment before you have had time to think.",
+      "date": "2026-11-30",
+      "audio": "assets/audio/blink.mp3",
+      "summary_pdf": "assets/summaries/blink.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
