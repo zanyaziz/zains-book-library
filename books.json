@@ -709,6 +709,15 @@
       "date": "2026-12-01",
       "audio": "assets/audio/tipping-point.mp3",
       "summary_pdf": "assets/summaries/tipping-point.pdf"
+    },
+    {
+      "episode": 72,
+      "slug": "guns-germs-and-steel",
+      "title": "Guns, Germs, and Steel",
+      "author": "Jared Diamond",
+      "blurb": "Jared Diamond asks why some societies ended up with all the power and wealth while others did not — and answers that geography, not genius, dealt the winning hand: domesticable plants and animals, a continent that let crops spread, and the germs that followed.",
+      "date": "2026-12-02",
+      "summary_pdf": "assets/summaries/guns-germs-and-steel.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
