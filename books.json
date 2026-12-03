@@ -719,6 +719,15 @@
       "date": "2026-12-02",
       "summary_pdf": "assets/summaries/guns-germs-and-steel.pdf",
       "audio": "assets/audio/guns-germs-and-steel.mp3"
+    },
+    {
+      "episode": 73,
+      "slug": "invisible-women",
+      "title": "Invisible Women",
+      "author": "Caroline Criado Perez",
+      "blurb": "Most of the world was designed using data about men. That is the argument of Invisible Women, and Caroline Criado Perez spends nearly 300 pages proving it with study after study, from car crashes to drug trials to office thermostats.",
+      "date": "2026-12-03",
+      "summary_pdf": "assets/summaries/invisible-women.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
