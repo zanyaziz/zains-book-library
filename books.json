@@ -729,6 +729,16 @@
       "date": "2026-12-03",
       "summary_pdf": "assets/summaries/invisible-women.pdf",
       "audio": "assets/audio/invisible-women.mp3"
+    },
+    {
+      "episode": 74,
+      "slug": "when-breath-becomes-air",
+      "title": "When Breath Becomes Air",
+      "author": "Paul Kalanithi",
+      "blurb": "Paul Kalanithi was a neurosurgeon at Stanford, thirty-six years old and one year from finishing his training, when he was diagnosed with stage IV lung cancer. He had never smoked.",
+      "date": "2026-12-04",
+      "audio": "assets/audio/when-breath-becomes-air.mp3",
+      "summary_pdf": "assets/summaries/when-breath-becomes-air.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
