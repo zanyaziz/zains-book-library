@@ -739,6 +739,15 @@
       "date": "2026-12-04",
       "audio": "assets/audio/when-breath-becomes-air.mp3",
       "summary_pdf": "assets/summaries/when-breath-becomes-air.pdf"
+    },
+    {
+      "episode": 75,
+      "slug": "a-short-history-of-nearly-everything",
+      "title": "A Short History of Nearly Everything",
+      "author": "Bill Bryson",
+      "blurb": "Bill Bryson was one of the world's most successful travel writers when he realized something embarrassing: he knew almost nothing about how the world actually works. He could not have said how old the Earth was, what an atom was made of, or why the sea is salty.",
+      "date": "2026-12-05",
+      "summary_pdf": "assets/summaries/a-short-history-of-nearly-everything.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
