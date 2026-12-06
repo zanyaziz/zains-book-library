@@ -749,6 +749,16 @@
       "date": "2026-12-05",
       "summary_pdf": "assets/summaries/a-short-history-of-nearly-everything.pdf",
       "audio": "assets/audio/a-short-history-of-nearly-everything.mp3"
+    },
+    {
+      "episode": 76,
+      "slug": "mans-search-for-meaning",
+      "title": "Man's Search for Meaning",
+      "author": "Viktor E. Frankl",
+      "blurb": "Viktor Frankl was a Viennese psychiatrist who spent three years in Nazi concentration camps — Theresienstadt, Auschwitz, Kaufering and Türkheim — and lost his parents, his brother, and his pregnant wife.",
+      "date": "2026-12-06",
+      "audio": "assets/audio/mans-search-for-meaning.mp3",
+      "summary_pdf": "assets/summaries/mans-search-for-meaning.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
