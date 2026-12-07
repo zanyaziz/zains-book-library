@@ -759,6 +759,16 @@
       "date": "2026-12-06",
       "audio": "assets/audio/mans-search-for-meaning.mp3",
       "summary_pdf": "assets/summaries/mans-search-for-meaning.pdf"
+    },
+    {
+      "episode": 77,
+      "slug": "subtle-art-of-not-giving-a-fck",
+      "title": "The Subtle Art of Not Giving a F*ck",
+      "author": "Mark Manson",
+      "blurb": "Mark Manson is a blogger-turned-author who got tired of the same message dominating the self-help world: think positive, visualize success, and good things will follow. His book is a loud, profane, deliberately rude rebuttal to all of that.",
+      "date": "2026-12-07",
+      "audio": "assets/audio/subtle-art-of-not-giving-a-fck.mp3",
+      "summary_pdf": "assets/summaries/subtle-art-of-not-giving-a-fck.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
