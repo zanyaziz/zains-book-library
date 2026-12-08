@@ -769,6 +769,16 @@
       "date": "2026-12-07",
       "audio": "assets/audio/subtle-art-of-not-giving-a-fck.mp3",
       "summary_pdf": "assets/summaries/subtle-art-of-not-giving-a-fck.pdf"
+    },
+    {
+      "episode": 78,
+      "slug": "freakonomics",
+      "title": "Freakonomics",
+      "author": "Steven D. Levitt and Stephen J. Dubner",
+      "blurb": "*Freakonomics* starts with a simple idea: economics is not about money. It is about incentives, and incentives explain almost everything people do.",
+      "date": "2026-12-08",
+      "audio": "assets/audio/freakonomics.mp3",
+      "summary_pdf": "assets/summaries/freakonomics.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
