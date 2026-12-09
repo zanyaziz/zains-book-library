@@ -779,6 +779,16 @@
       "date": "2026-12-08",
       "audio": "assets/audio/freakonomics.mp3",
       "summary_pdf": "assets/summaries/freakonomics.pdf"
+    },
+    {
+      "episode": 79,
+      "slug": "atomic-habits",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "blurb": "Atomic Habits argues that lasting change rarely comes from a dramatic overhaul or a burst of motivation, but from small, repeatable behaviors that compound over time. James Clear shows how to build good habits and break bad ones by redesigning cues, cravings, responses, and rewards, and by shifting your focus from outcomes to identity and systems.",
+      "date": "2026-12-09",
+      "audio": "assets/audio/atomic-habits.mp3",
+      "summary_pdf": "assets/summaries/atomic-habits.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
