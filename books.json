@@ -789,6 +789,16 @@
       "date": "2026-12-09",
       "audio": "assets/audio/atomic-habits.mp3",
       "summary_pdf": "assets/summaries/atomic-habits.pdf"
+    },
+    {
+      "episode": 80,
+      "slug": "body-keeps-the-score",
+      "title": "The Body Keeps the Score",
+      "author": "Bessel van der Kolk",
+      "blurb": "The Body Keeps the Score, published in 2014 by psychiatrist Bessel van der Kolk, argues that trauma is not only a memory of something terrible that happened in the past.",
+      "date": "2026-12-10",
+      "audio": "assets/audio/body-keeps-the-score.mp3",
+      "summary_pdf": "assets/summaries/body-keeps-the-score.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
