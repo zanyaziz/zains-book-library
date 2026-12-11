@@ -799,6 +799,16 @@
       "date": "2026-12-10",
       "audio": "assets/audio/body-keeps-the-score.mp3",
       "summary_pdf": "assets/summaries/body-keeps-the-score.pdf"
+    },
+    {
+      "episode": 81,
+      "slug": "everything-is-tuberculosis",
+      "title": "Everything Is Tuberculosis",
+      "author": "John Green",
+      "blurb": "Everything Is Tuberculosis, published in 2025, is a short work of narrative nonfiction by John Green, the novelist best known for The Fault in Our Stars and, with his brother Hank, for a long-running online community built around curiosity, science, and a certain earnest hopefulness.",
+      "date": "2026-12-11",
+      "audio": "assets/audio/everything-is-tuberculosis.mp3",
+      "summary_pdf": "assets/summaries/everything-is-tuberculosis.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
