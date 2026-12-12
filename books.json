@@ -809,6 +809,16 @@
       "date": "2026-12-11",
       "audio": "assets/audio/everything-is-tuberculosis.mp3",
       "summary_pdf": "assets/summaries/everything-is-tuberculosis.pdf"
+    },
+    {
+      "episode": 82,
+      "slug": "why-we-sleep",
+      "title": "Why We Sleep",
+      "author": "Matthew Walker",
+      "blurb": "Matthew Walker, a neuroscientist and sleep researcher, argues that sleep is not downtime but one of the most powerful health interventions we have. In Why We Sleep he explains how the body clock and a chemical sleep pressure govern when we feel tired, and how short or broken sleep affects learning, memory, mood, immunity, heart health, metabolism, and lifespan.",
+      "date": "2026-12-12",
+      "audio": "assets/audio/why-we-sleep.mp3",
+      "summary_pdf": "assets/summaries/why-we-sleep.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
