@@ -822,11 +822,5 @@
     }
   ],
   "series": "Zains Morning Commute Books",
-  "upcoming": [
-    {
-      "episode": 83,
-      "title": "Homo Deus",
-      "author": "Yuval Noah Harari"
-    }
-  ]
+  "upcoming": []
 }
