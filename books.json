@@ -832,5 +832,66 @@
     }
   ],
   "series": "Zains Morning Commute Books",
-  "upcoming": []
+  "upcoming": [
+    {
+      "episode": 84,
+      "title": "How the World Really Works",
+      "author": "Vaclav Smil"
+    },
+    {
+      "episode": 85,
+      "title": "The Sixth Extinction",
+      "author": "Elizabeth Kolbert"
+    },
+    {
+      "episode": 86,
+      "title": "Why Nations Fail",
+      "author": "Daron Acemoglu and James A. Robinson"
+    },
+    {
+      "episode": 87,
+      "title": "Shoe Dog",
+      "author": "Phil Knight"
+    },
+    {
+      "episode": 88,
+      "title": "Educated",
+      "author": "Tara Westover"
+    },
+    {
+      "episode": 89,
+      "title": "Enlightenment Now",
+      "author": "Steven Pinker"
+    },
+    {
+      "episode": 90,
+      "title": "The Emperor of All Maladies",
+      "author": "Siddhartha Mukherjee"
+    },
+    {
+      "episode": 91,
+      "title": "An Immense World",
+      "author": "Ed Yong"
+    },
+    {
+      "episode": 92,
+      "title": "The Wager",
+      "author": "David Grann"
+    },
+    {
+      "episode": 93,
+      "title": "Born in Blackness",
+      "author": "Howard W. French"
+    },
+    {
+      "episode": 94,
+      "title": "The Infinity Machine",
+      "author": "Sebastian Mallaby"
+    },
+    {
+      "episode": 95,
+      "title": "Days of Love and Rage",
+      "author": "Anand Gopal"
+    }
+  ]
 }
