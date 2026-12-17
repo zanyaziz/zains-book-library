@@ -1231,6 +1231,42 @@
     flashCard.classList.add('flash');
     setTimeout(() => flashCard.classList.remove('flash'), 2600);
   }
+  // Autoplay: when an episode ends, play the next episode (chronologically;
+  // cards are newest-first, so the next episode is the previous card).
+  const audios = cards.map(c => c.querySelector('audio'));
+  function playCard(idx){
+    const audio = audios[idx];
+    if (!audio) return;
+    const targetPage = Math.floor(idx / PAGE_SIZE) + 1;
+    if (targetPage !== page) { page = targetPage; render(); }
+    const card = cards[idx];
+    if (history.replaceState) history.replaceState(null, '', '#' + card.id);
+    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    card.classList.add('flash');
+    setTimeout(() => card.classList.remove('flash'), 2600);
+    const title = card.querySelector('h2') ? card.querySelector('h2').textContent.trim() : '';
+    if (title) showToast('Up next: ' + title);
+    audio.play().catch(() => {});
+  }
+  audios.forEach((audio, idx) => {
+    if (!audio) return;
+    audio.addEventListener('play', () => {
+      audios.forEach(other => { if (other && other !== audio && !other.paused) other.pause(); });
+      const card = cards[idx];
+      const title = card.querySelector('h2') ? card.querySelector('h2').textContent.trim() : '';
+      if ('mediaSession' in navigator && title) {
+        try {
+          navigator.mediaSession.metadata = new MediaMetadata({ title: title, artist: 'Morning Commute Books' });
+          navigator.mediaSession.setActionHandler('nexttrack', idx > 0 ? () => playCard(idx - 1) : null);
+          navigator.mediaSession.setActionHandler('previoustrack', idx < cards.length - 1 ? () => playCard(idx + 1) : null);
+        } catch (e) {}
+      }
+    });
+    audio.addEventListener('ended', () => {
+      if (idx > 0) playCard(idx - 1);
+      else showToast('That was the latest episode');
+    });
+  });
   const toast = document.createElement('div');
   toast.id = 'toast';
   toast.setAttribute('role', 'status');
