@@ -829,6 +829,16 @@
       "date": "2026-12-13",
       "audio": "assets/audio/homo-deus.mp3",
       "summary_pdf": "assets/summaries/homo-deus.pdf"
+    },
+    {
+      "episode": 84,
+      "slug": "how-the-world-really-works",
+      "title": "How the World Really Works",
+      "author": "Vaclav Smil",
+      "blurb": "Vaclav Smil's *How the World Really Works* (2022) is a bracing audit of the physical foundations beneath modern life. Its central claim is simple: civilization runs on energy and materials, not on information, intentions, or slogans.",
+      "date": "2026-12-17",
+      "audio": "assets/audio/how-the-world-really-works.mp3",
+      "summary_pdf": "assets/summaries/how-the-world-really-works.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
