@@ -849,6 +849,16 @@
       "date": "2026-12-18",
       "summary_pdf": "assets/summaries/sixth-extinction.pdf",
       "audio": "assets/audio/sixth-extinction.mp3"
+    },
+    {
+      "episode": 86,
+      "slug": "why-nations-fail",
+      "title": "Why Nations Fail",
+      "author": "Daron Acemoglu and James A. Robinson",
+      "blurb": "Why are some countries rich and others poor, and why does that gap persist for centuries? Daron Acemoglu and James A. Robinson argue the answer is neither geography, nor culture, nor the ignorance of rulers.",
+      "date": "2026-12-19",
+      "audio": "assets/audio/why-nations-fail.mp3",
+      "summary_pdf": "assets/summaries/why-nations-fail.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
