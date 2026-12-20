@@ -859,6 +859,16 @@
       "date": "2026-12-19",
       "audio": "assets/audio/why-nations-fail.mp3",
       "summary_pdf": "assets/summaries/why-nations-fail.pdf"
+    },
+    {
+      "episode": 87,
+      "slug": "shoe-dog",
+      "title": "Shoe Dog",
+      "author": "Phil Knight",
+      "blurb": "Shoe Dog is Phil Knight's memoir of how a shy twenty-four-year-old with a borrowed five hundred dollars, a trunk full of Japanese running shoes, and no real plan built Nike — surviving cash crises, bank cutoffs, lawsuits, an FBI investigation, and a near-fatal break with his supplier along the way. It is less a business manual than a story about obsession, loyalty, and staying alive one payroll at a time.",
+      "date": "2026-12-20",
+      "audio": "assets/audio/shoe-dog.mp3",
+      "summary_pdf": "assets/summaries/shoe-dog.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
