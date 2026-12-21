@@ -869,6 +869,16 @@
       "date": "2026-12-20",
       "audio": "assets/audio/shoe-dog.mp3",
       "summary_pdf": "assets/summaries/shoe-dog.pdf"
+    },
+    {
+      "episode": 88,
+      "slug": "educated",
+      "title": "Educated",
+      "author": "Tara Westover",
+      "blurb": "Educated (2018) is Tara Westover's memoir of growing up in a survivalist Mormon family in rural Idaho that kept her out of school, then teaching herself enough to enter Brigham Young University at seventeen and eventually earn a PhD from Cambridge. It is an account of what it costs to build a mind of your own when the people you love insist that loyalty means accepting their version of reality.",
+      "date": "2026-12-21",
+      "audio": "assets/audio/educated.mp3",
+      "summary_pdf": "assets/summaries/educated.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
