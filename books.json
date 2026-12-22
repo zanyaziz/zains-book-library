@@ -879,6 +879,16 @@
       "date": "2026-12-21",
       "audio": "assets/audio/educated.mp3",
       "summary_pdf": "assets/summaries/educated.pdf"
+    },
+    {
+      "episode": 89,
+      "slug": "enlightenment-now",
+      "title": "Enlightenment Now",
+      "author": "Steven Pinker",
+      "blurb": "Enlightenment Now (2018) is Steven Pinker's defense of the idea that the world has gotten dramatically better — and that it got better because human beings applied three Enlightenment ideals: reason, science, and humanism. Across fifteen measures of human flourishing, from child mortality and extreme poverty to democracy, literacy, and safety, Pinker assembles long-run data showing steep, sustained improvement, then asks why almost nobody believes it.",
+      "date": "2026-12-22",
+      "audio": "assets/audio/enlightenment-now.mp3",
+      "summary_pdf": "assets/summaries/enlightenment-now.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
