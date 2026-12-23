@@ -889,6 +889,16 @@
       "date": "2026-12-22",
       "audio": "assets/audio/enlightenment-now.mp3",
       "summary_pdf": "assets/summaries/enlightenment-now.pdf"
+    },
+    {
+      "episode": 90,
+      "slug": "emperor-of-all-maladies",
+      "title": "The Emperor of All Maladies",
+      "author": "Siddhartha Mukherjee",
+      "blurb": "The Emperor of All Maladies is a biography of cancer: a history of a disease, the people who have tried to understand and defeat it, and the patients who have lived inside its uncertainty. Siddhartha Mukherjee, an oncologist and researcher, begins with Carla Reed, a young mother diagnosed with leukemia, and uses her treatment as a frame for a story that stretches from ancient Egypt to the molecular laboratories of the twenty-first century.",
+      "date": "2026-12-23",
+      "audio": "assets/audio/emperor-of-all-maladies.mp3",
+      "summary_pdf": "assets/summaries/emperor-of-all-maladies.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
