@@ -899,6 +899,16 @@
       "date": "2026-12-23",
       "audio": "assets/audio/emperor-of-all-maladies.mp3",
       "summary_pdf": "assets/summaries/emperor-of-all-maladies.pdf"
+    },
+    {
+      "episode": 91,
+      "slug": "an-immense-world",
+      "title": "An Immense World",
+      "author": "Ed Yong",
+      "blurb": "Ed Yong's An Immense World (2022) is a tour of the senses of other animals, and of the radically different realities those senses create. A dog inhabits a world built largely from smell, a bee sees patterns in ultraviolet light that are invisible to us, a bat maps a cave with echoes, and some fish navigate by sensing electric fields. Yong argues that there is no single, objective version of nature that every creature perceives; each species lives inside its own sensory bubble, shaped by evolution for its own needs.",
+      "date": "2026-12-24",
+      "audio": "assets/audio/an-immense-world.mp3",
+      "summary_pdf": "assets/summaries/an-immense-world.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
