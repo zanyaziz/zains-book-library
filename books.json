@@ -909,6 +909,16 @@
       "date": "2026-12-24",
       "audio": "assets/audio/an-immense-world.mp3",
       "summary_pdf": "assets/summaries/an-immense-world.pdf"
+    },
+    {
+      "episode": 92,
+      "slug": "the-wager",
+      "title": "The Wager",
+      "author": "David Grann",
+      "blurb": "In 1740, during Britain's war with Spain, HMS Wager sailed with Commodore George Anson's squadron toward the Pacific, hoping to capture Spanish treasure. Storms, scurvy, and terrible navigation destroyed the expedition, and in January 1741 the Wager wrecked on a desolate island off Patagonia. Hunger turned hierarchy into conflict: Captain David Cheap shot a man, discipline collapsed, and the crew split, with gunner John Bulkeley leading most men through the Strait of Magellan to Brazil while Cheap's party was later captured by the Spanish. Each side accused the other of mutiny and murder. David Grann reconstructs the disaster from journals, letters, and court records, showing how empire, rank, and storytelling shaped who was believed.",
+      "date": "2026-12-25",
+      "audio": "assets/audio/the-wager.mp3",
+      "summary_pdf": "assets/summaries/the-wager.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
