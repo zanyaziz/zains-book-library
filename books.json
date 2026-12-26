@@ -919,15 +919,20 @@
       "date": "2026-12-25",
       "audio": "assets/audio/the-wager.mp3",
       "summary_pdf": "assets/summaries/the-wager.pdf"
+    },
+    {
+      "episode": 93,
+      "slug": "born-in-blackness",
+      "title": "Born in Blackness",
+      "author": "Howard W. French",
+      "blurb": "Howard W. French argues that the modern world was not made in Europe and then exported to everyone else; it was made, from the very beginning, through Africa and through Africans. Starting with the Portuguese arrival on the Gold Coast in 1471, he traces how African gold financed European expansion, how the transatlantic slave trade and the plantation complex in Brazil, the Caribbean, and the United States generated the wealth, commodities, and financial systems on which global capitalism and industrialization were built, and how enslaved and free Africans resisted, shaped cultures, and fought in the wars that decided the modern order. The book is a corrective to histories that treat Africa as a backdrop: in French's telling, Black people were not late arrivals to modernity but among its central makers, even as race was invented to deny them credit and humanity.",
+      "date": "2026-12-26",
+      "audio": "assets/audio/born-in-blackness.mp3",
+      "summary_pdf": "assets/summaries/born-in-blackness.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
   "upcoming": [
-    {
-      "episode": 93,
-      "title": "Born in Blackness",
-      "author": "Howard W. French"
-    },
     {
       "episode": 94,
       "title": "The Infinity Machine",
