@@ -929,6 +929,16 @@
       "date": "2026-12-26",
       "audio": "assets/audio/born-in-blackness.mp3",
       "summary_pdf": "assets/summaries/born-in-blackness.pdf"
+    },
+    {
+      "episode": 94,
+      "slug": "infinity-machine",
+      "title": "The Infinity Machine",
+      "author": "Sebastian Mallaby",
+      "blurb": "Sebastian Mallaby's The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence (Penguin Press, 2026) is the story of how a chess prodigy and games programmer built the laboratory that taught machines to master Go, fold proteins, and compete in the race for general intelligence. Based on some 30 hours of conversation with Hassabis over three years and more than 100 interviews — including estranged cofounder Mustafa Suleyman and rival Ilya Sutskever — it is both a biography and an institutional history of modern AI.",
+      "date": "2026-12-27",
+      "audio": "assets/audio/infinity-machine.mp3",
+      "summary_pdf": "assets/summaries/infinity-machine.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
