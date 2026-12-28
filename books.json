@@ -939,6 +939,16 @@
       "date": "2026-12-27",
       "audio": "assets/audio/infinity-machine.mp3",
       "summary_pdf": "assets/summaries/infinity-machine.pdf"
+    },
+    {
+      "episode": 95,
+      "slug": "days-of-love-and-rage",
+      "title": "Days of Love and Rage",
+      "author": "Anand Gopal",
+      "blurb": "Anand Gopal's *Days of Love and Rage* tells the Syrian revolution from the inside of one overlooked city, Manbij in northern Syria, through the lives of ordinary people who helped expel a dictatorship, briefly governed themselves, and then watched their experiment fracture under war, extremism, and foreign intervention.",
+      "date": "2026-12-28",
+      "audio": "assets/audio/days-of-love-and-rage.mp3",
+      "summary_pdf": "assets/summaries/days-of-love-and-rage.pdf"
     }
   ],
   "series": "Zains Morning Commute Books",
