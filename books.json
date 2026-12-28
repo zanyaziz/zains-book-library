@@ -942,11 +942,5 @@
     }
   ],
   "series": "Zains Morning Commute Books",
-  "upcoming": [
-    {
-      "episode": 95,
-      "title": "Days of Love and Rage",
-      "author": "Anand Gopal"
-    }
-  ]
+  "upcoming": []
 }
